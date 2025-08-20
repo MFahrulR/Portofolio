@@ -1,0 +1,234 @@
+vCard - Personal Portfolio
+
+# sidebar
+
+alt = Muh Fahrul Rozi
+Muh Fahrul Rozi
+Web developer
+
+Show Contacts
+
+Email
+rozi11788@gmail.com
+
+Phone
++62 877-8856-2657
+
+Birthday
+September 13, 2001
+
+Location
+Pamulang, Tangsel, Indonesia
+
+# navbar
+
+About
+Resume
+Portfolio
+Contact
+
+# about
+
+About me
+
+A fresh graduate with a strong passion for learning and developing in the professional world. Able to
+work independently and in a team, adapt quickly, and possess a disciplined and responsible attitude.
+Ready to face new challenges and committed to making the best contribution to the company.
+
+## service
+
+What i'm doing
+
+alt = design icon
+Web design
+The most modern and high-quality design made at a professional level.
+
+alt = Web development icon
+Web development
+High-quality development of sites at the professional level.
+
+alt = mobile app icon
+Skripsi Jockey
+Professional in helping to complete skripsi or final assignment.
+
+
+## testimonials
+
+Testimonials
+
+alt = Ienhub
+Ienhub
+Saya sangat puas dengan layanan pembuatan website dari tim ini. Prosesnya cepat, komunikatif, dan hasilnya sangat profesional. Website saya sekarang tampil menarik, responsif di semua perangkat, dan mudah digunakan oleh pelanggan. Sejak website saya online, penjualan meningkat lebih dari 40%! Terima kasih banyak atas bantuannya.
+
+alt = Bryan Farriq
+Bryan Farriq
+"Awalnya saya benar-benar bingung mau mulai dari mana ngerjain skripsi, apalagi dosen pembimbing saya super sibuk. Untung ketemu jasa ini! Penulisan skripsinya rapi, lengkap dengan sumber referensi terbaru, dan aplikasinya juga berfungsi sempurna. Bahkan pas sidang, saya bisa jelasin semua dengan lancar karena dikasih panduan juga. Recommended banget buat yang butuh bantuan skripsi + aplikasi!".
+
+alt = Putri Thesa
+Putri Thesa
+"Saya order paket lengkap: penulisan skripsi + aplikasi web dengan fitur login, CRUD, dan laporan. Dikerjain cepet, komunikasinya juga enak. Saya tinggal fokus belajar buat sidang karena semuanya udah disiapin dengan rapi. Gak nyesel sama sekali pakai jasa ini.
+
+alt = Awang Lembayung
+Awang Lembayung
+"Skripsi saya tentang sistem pengelolaan data UMKM. Saya request pakai framework Laravel, dan hasilnya keren! Tampilan web-nya bersih, fungsional, dan dokumentasi teknisnya jelas. Dosen saya puas, saya pun lulus tanpa drama. Thank you banget!".
+
+
+## clients
+
+Clients
+
+alt = client logo
+
+
+
+# resume
+
+Resume
+
+Education
+
+University school of the arts
+2007 — 2008
+Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et quas molestias exceptur.
+
+New york academy of art
+2006 — 2007
+Ratione voluptatem sequi nesciunt, facere quisquams facere menda ossimus, omnis voluptas assumenda est omnis..
+
+High school of art and design
+2002 — 2004
+Duis aute irure dolor in reprehenderit in voluptate, quila voluptas mag odit aut fugit, sed consequuntur magni dolores eos.
+
+Experience
+
+Creative director
+2015 — Present
+Nemo enim ipsam voluptatem blanditiis praesentium voluptum delenit atque corrupti, quos dolores et qvuas molestias exceptur.
+
+Art director
+2013 — 2015
+Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et quas molestias exceptur.
+
+Web designer
+2010 — 2013
+Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et quas molestias exceptur.
+
+My skills
+
+Web design
+80%
+Graphic design
+70%
+Branding
+90%
+WordPress
+50%
+
+
+
+# portfolio
+
+Portfolio
+
+All
+Web design
+Applications
+Web development
+
+Select category
+All
+Web design
+Applications
+Web development
+
+alt = finance
+Finance
+Web development
+
+alt = orizon
+Orizon
+Web development
+
+alt = fundo
+Fundo
+Web design
+
+alt = brawlhalla
+Brawlhalla
+Applications
+
+alt = dsm.
+DSM.
+Web design
+
+alt = metaspark
+MetaSpark
+Web design
+
+alt = summary
+Summary
+Web development
+
+alt = task manager
+Task Manager
+Applications
+
+alt = arrival
+Arrival
+Web development
+
+
+
+# blog
+
+Blog
+
+alt = Design conferences in 2022
+Design
+Fab 23, 2022
+Design conferences in 2022
+Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
+
+alt = Best fonts every designer
+Design
+Fab 23, 2022
+Best fonts every designer
+Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
+
+alt = Design digest #80
+Design
+Fab 23, 2022
+Design digest #80
+Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
+
+alt = UI interactions of the week
+Design
+Fab 23, 2022
+UI interactions of the week
+Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
+
+alt = The forgotten art of spacing
+Design
+Fab 23, 2022
+The Forgotten Art Of Spacing
+Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+alt = Design digest #79
+Design
+Fab 23, 2022
+Design Digest #79
+Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
+
+
+
+# contact
+
+Contact
+
+Contact Form
+
+Full name
+Email address
+Your Message
+
+Send Message
